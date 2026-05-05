@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Zanja Mazatlán</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>La Zanja Mazatlán</h1>
+    <p>Mariscos frescos y buen ambiente</p>
+    <img src="imagenes/lazanja1.jpg.jpg" alt="Fachada del restaurante La Zanja" class="imagen-restaurante">
+  </header>
+
+  <nav>
+    <a href="#Ceviches">Ceviches</a>
+    <a href="#Pa' picar">Pa' picar</a>
+    <a href="#snacks">Snacks</a>
+  </nav>
+
+  <!-- Inicio de secciones con capacidad de selección (carrito) -->
+  <section id="Ceviches">
+    <h2>Platos de Mariscos</h2>
+    <div class="menu">
+      <!-- Cada plato: h3 (nombre) + p (descripción) ya existente; se agrega contenedor de selección -->
+      <div class="menu-item" data-nombre="Ceviche de camarón crudo" data-descripcion="200g de camarón, pepino, cebolla, cilantro y el sazón de la casa.">
+        <h3>Ceviche de camarón crudo</h3>
+        <p>200g de camarón, pepino, cebolla, cilantro y el sazón de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Ceviche de camarón cocido" data-descripcion="200g de camarón, pepino, cebolla, cilantro y el sazón de la casa.">
+        <h3>Ceviche de camarón cocido</h3>
+        <p>200g de camarón, pepino, cebolla, cilantro y el sazón de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Ceviche de atun" data-descripcion="200g de atun, pepino, cebolla, cilantro y el sazón de la casa.">
+        <h3>Ceviche de atun</h3>
+        <p>200g de atun, pepino, cebolla, cilantro y el sazón de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Ceviche de pulpo" data-descripcion="200g de pulpo, pepino, cebolla, cilantro y el sazón de la casa.">
+        <h3>Ceviche de pulpo</h3>
+        <p>200g de pulpo, pepino, cebolla, cilantro y el sazón de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+       <div class="menu-item" data-nombre="Ceviche mixto" data-descripcion="Pulpo, camarón cocido, camarón crudo y atún. Pepino, cebolla, cilantro y el sazón de la casa.">
+        <h3>Ceviche mixto</h3>
+        <p>Pulpo, camarón cocido, camarón crudo y atún. Pepino, cebolla, cilantro y el sazón de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Sierra natural" data-descripcion="200g de sierra, pepino, cebolla, cilantro y el sazón de la casa.">
+        <h3>Sierra natural</h3>
+        <p>200g de sierra, pepino, cebolla, cilantro y el sazón de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Sierra con zanahoria" data-descripcion="200g de sierra, zanahoria, cebolla, cilantro y el sazón de la casa.">
+        <h3>Sierra con zanahoria</h3>
+        <p>200g de sierra, zanahoria, cebolla, cilantro y el sazón de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="Pa' picar">
+    <h2>Pa' picar</h2>
+    <div class="menu">
+      <div class="menu-item" data-nombre="Camarones cocidos" data-descripcion="">
+        <h3>Camarones cocidos</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Pulpo" data-descripcion="">
+        <h3>Pulpo</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Aguachile verde" data-descripcion="">
+        <h3>Aguachile verde</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Aaguachile negro" data-descripcion="">
+        <h3>Aaguachile negro</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Aguachile rojo" data-descripcion="">
+        <h3>Aguachile rojo</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Aguachile Bi" data-descripcion="mitad verde y mitad rojo.">
+        <h3>Aguachile Bi</h3>
+        <p>mitad verde y mitad rojo.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Especialito" data-descripcion="crudo, cocido y atun">
+        <h3>Especialito</h3>
+        <p>crudo, cocido y atun</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="mixto" data-descripcion="crudo, atun y pulpo">
+        <h3>mixto</h3>
+        <p>crudo, atun y pulpo</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="sashimi de atun" data-descripcion="">
+        <h3>sashimi de atun</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Aguashimi verde" data-descripcion="mitad aguachile verde y mitad sashimi">
+        <h3>Aguashimi verde</h3>
+        <p>mitad aguachile verde y mitad sashimi</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Aguashimi negro" data-descripcion="mitad aguachile negro y mitad sashimi">
+        <h3>Aguashimi negro</h3>
+        <p>mitad aguachile negro y mitad sashimi</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Cevishimi" data-descripcion="sashimi al rededor, ceviche al centro.">
+        <h3>Cevishimi</h3>
+        <p>sashimi al rededor, ceviche al centro.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Camarones para pelar" data-descripcion="">
+        <h3>Camarones para pelar</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Camaron cocido con pulpo" data-descripcion="">
+        <h3>Camaron cocido con pulpo</h3>
+        <p></p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="De' tocho" data-descripcion="atun, pulpo, camaron crudo y cocido">
+        <h3>De' tocho</h3>
+        <p>atun, pulpo, camaron crudo y cocido</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="snacks">
+    <h2>Snacks</h2>
+    <div class="menu">
+      <div class="menu-item" data-nombre="Orden de boneless" data-descripcion="Orden de boneless con salsa al gusto: BBQ, BBQ picante, búfalo o mango habanero.">
+        <h3>Orden de boneless</h3>
+        <p>Orden de boneless con salsa al gusto: BBQ, BBQ picante, búfalo o mango habanero.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Orden de alitas" data-descripcion="Orden de alitas con salsa al gusto: BBQ, BBQ picante, búfalo o mango habanero.">
+        <h3>Orden de alitas</h3>
+        <p>Orden de alitas con salsa al gusto: BBQ, BBQ picante, búfalo o mango habanero.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Salchicha tipo estadio" data-descripcion="Acompañadas con salsa de la casa, limón y sal.">
+        <h3>Salchicha tipo estadio</h3>
+        <p>Acompañadas con salsa de la casa, limón y sal.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Orden de papas a la francesa" data-descripcion="Papas a la francesa sazonadas con pimienta y sal.">
+        <h3>Orden de papas a la francesa</h3>
+        <p>Papas a la francesa sazonadas con pimienta y sal.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Orden de papas en gajo" data-descripcion="Con salsa de la casa.">
+        <h3>Orden de papas en gajo</h3>
+        <p>Con salsa de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Charola coqueta" data-descripcion="media orden de alitas, boneless, papa francesa, salchichas y ros de cebolla.">
+        <h3>Charola coqueta</h3>
+        <p>media orden de alitas, boneless, papa francesa, salchichas y ros de cebolla.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Aros de cebolla" data-descripcion="Con salsa de la casa.">
+        <h3>Aros de cebolla</h3>
+        <p>Con salsa de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Dedos de queso" data-descripcion="Con salsa de la casa.">
+        <h3>Dedos de queso</h3>
+        <p>Con salsa de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Chicharron de atun" data-descripcion="Con salsa de la casa.">
+        <h3>Chicharron de atun</h3>
+        <p>Con salsa de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+
+      <div class="menu-item" data-nombre="Palomitas de camaron" data-descripcion="Con salsa de la casa.">
+        <h3>Palomitas de camaron</h3>
+        <p>Con salsa de la casa.</p>
+        <div class="seleccion" style="display:none;">
+          <label>Cantidad: <input type="number" min="1" value="1" class="cant-input" /></label>
+          <button class="agregar-btn">Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>VISITA NUESTRAS REDES SOCIALES O MANDANOS UN WHATSAPP</p>
+    <div class="redes">
+      <a href="https://www.instagram.com/lazanja_mariscos?igsh=Zzl0bnZ5cWo2bGpv" target="_blank">Instagram</a> |
+      <a href="https://www.facebook.com/profile.php?id=61575033981064" target="_blank">Facebook</a> |
+      <a href="https://wa.me/6692276093" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </footer>
+
+  <!-- Carrito y lógica de envío por WhatsApp -->
+  <div id="carrito" style="position:fixed; bottom:16px; right:16px; background:#fff; border:1px solid #ccc; padding:12px; border-radius:8px; display:none; z-index:999;">
+    <strong>Carrito</strong>
+    <ul id="carrito-lista" style="margin:8px 0; padding-left:18px;"></ul>
+    <button id="btn-enviar" style="padding:8px 12px; background:#25D366; color:white; border:none; border-radius:6px; cursor:pointer;">Enviar pedido por WhatsApp</button>
+    <button id="btn-close" style="padding:6px 10px; margin-left:8px; border:none; border-radius:6px; cursor:pointer;">Cerrar</button>
+  </div>
+
+  <script>
+    // Carrito simple en memoria
+    const carrito = [];
+
+    // Elementos
+    const carritoDiv = document.getElementById('carrito');
+    const listaUl = document.getElementById('carrito-lista');
+    const btnEnviar = document.getElementById('btn-enviar');
+    const btnClose = document.getElementById('btn-close');
+    const numeroWhatsApp = "6692276093";
+
+    // Mostrar/ocultar carrito
+    function showCarrito() { carritoDiv.style.display = 'block'; }
+    function hideCarrito() { carritoDiv.style.display = 'none'; }
+
+    // Actualizar visual del carrito
+    function renderCarrito() {
+      listaUl.innerHTML = '';
+      if (carrito.length === 0) {
+        listaUl.innerHTML = '<li>El carrito está vacío.</li>';
+      } else {
+        carrito.forEach((item, idx) => {
+          const li = document.createElement('li');
+          li.textContent = `${item.cantidad} x ${item.nombre}`;
+          // Botón para eliminar individual
+          const btnX = document.createElement('button');
+          btnX.textContent = '×';
+          btnX.style.marginLeft = '8px';
+          btnX.style.border = 'none';
+          btnX.style.background = 'transparent';
+          btnX.style.cursor = 'pointer';
+          btnX.addEventListener('click', () => {
+            carrito.splice(idx, 1);
+            renderCarrito();
+          });
+          li.appendChild(btnX);
+          listaUl.appendChild(li);
+        });
+      }
+    }
+
+    // Construir mensaje para WhatsApp
+    function construirMensaje() {
+      if (carrito.length === 0) return '';
+      let lines = carrito.map(it => `- ${it.cantidad} x ${it.nombre}`);
+      return `Pedido La Zanja Mazatlán:%0A${lines.join('%0A')}`;
+    }
+
+    // Enviar pedido a WhatsApp
+    btnEnviar.addEventListener('click', () => {
+      const mensaje = construirMensaje();
+      if (!mensaje) {
+        alert('El carrito está vacío.');
+        return;
+      }
+      const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank');
+    });
+
+    btnClose.addEventListener('click', () => hideCarrito());
+
+    // Activar selección al hacer clic en un plato
+    document.querySelectorAll('.menu-item').forEach(item => {
+      const desc = item.querySelector('.seleccion');
+      // Mostramos el panel de selección cuando se haga clic en el plato
+      item.addEventListener('click', (e) => {
+        // Evitar que se abra cuando se haga clic en el botón de agregar
+        if (e.target && e.target.classList.contains('agregar-btn')) return;
+        // Toggle de selección
+        if (desc.style.display === 'none') {
+          desc.style.display = 'block';
+          // Aseguramos que carrito visible para interacción
+          showCarrito();
+        } else {
+          desc.style.display = 'none';
+        }
+      });
+
+      // Botón "Agregar al carrito" por fila
+      const btn = item.querySelector('.agregar-btn');
+      if (btn) {
+        btn.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          const nombre = item.getAttribute('data-nombre') || item.querySelector('h3')?.textContent?.trim() || '';
+          const cantidadInput = item.querySelector('.cant-input');
+          const cantidad = parseInt(cantidadInput?.value || '1', 10);
+          if (!nombre) return;
+          // Agregar al carrito
+          carrito.push({ nombre, cantidad });
+          renderCarrito();
+          // Opcional: cerrar selección para claridad
+          const panel = item.querySelector('.seleccion');
+          if (panel) panel.style.display = 'none';
+          // Mostrar carrito
+          showCarrito();
+        });
+      }
+    });
+  </script>
+</body>
+</html>
